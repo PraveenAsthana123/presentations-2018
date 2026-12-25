@@ -1,10 +1,69 @@
-# Momentum 2018 Presentation Materials
+# presentations-2018
 
-## Session List
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
 
-* [Design Pattern Mastery](https://ardalis.com/momentum-dev-conference-and-design-patterns) - [Steve Smith (@ardalis)](https://twitter.com/ardalis)
-* [Modern Data Pipelines with Apache Airflow](Modern-Data-Pipelines-with-Apache-Airflow.pdf) - [Andy Cooper](https://twitter.com/andscoop/), [Taylor Edmiston](https://twitter.com/kicksopenminds)
-* [Take the Toxic Out of Your Team and Up the Efficiency With the Power of Google](JasonBlackhurst-TakeTheToxicOutOfYourTeam.pdf) - [Jason Slim Blackhurst](https://twitter.com/alsoKnownAsSlim)
-* [The Hows and Whys of a Distributed SQL Database](AlexRobinson-TheHowsAndWhysOfADistributedSQLDatabase.pdf) - [Alex Robinson](https://twitter.com/alexwritescode)
-* [C# Without Nulls or Exceptions](CSharp-without-nulls-or-exceptions.pdf) - [Reid Evans (@ReidNEvans)](https://twitter.com/reidnevans)
-* [Programs that Write Programs](CraigStuntz-ProgramsThatWritePrograms.md) - [Craig Stuntz (@craigstuntz)](https://twitter.com/craigstuntz)
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
+
+## At a glance
+
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | NO TESTS FOUND |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | NO LOCKFILE |
+| Install + build (this audit) | NOT RUN (no package.json) |
+| Tailwind in dependencies | no |
+
+## Technology stack
+
+
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
+
+## Architecture
+
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
+
+### Request flow
+
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
+
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
+## Run it
+
+```bash
+npm install
+```
+
+Default URL: NOT DOCUMENTED (no -p in scripts)
+
+## Configuration
+
+No environment variables found in code.
+
+
+## Pages
+
+
+## API routes
+
+None found.
+
+## Known gaps
+
+- No tests found.
+- No lockfile: builds are not reproducible.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
+
+## License
+
+Private repository. No licence granted.
